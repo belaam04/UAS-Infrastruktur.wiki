@@ -15,16 +15,3 @@ target disini untuk kedepannya aplikasi mobile GO UM ini perlu fokus untuk diken
 
 **mencapai targetnya**
 
-
-****
-***
-
-***
-
-***
-
-***
-1. 1. 1. 
-***
-
-***
