@@ -2,7 +2,7 @@
 
 
 
-**Go Um ** adalah suatu layanan aplikasi mobile yang disediakan bagi pelaku usaha mikro yang ada di Kabupaten Tangerang, Provinsi Banten. Melalui aplikasi ini maka calon pembeli dapat memilih produk yang diinginkan dengan cara melakukan komunikasi langsung dengan si pemilik produk via whatsapp yang sudah disertakan fasilitas di dalam applikasi.
+**Go Um** adalah suatu layanan aplikasi mobile yang disediakan bagi pelaku usaha mikro yang ada di Kabupaten Tangerang, Provinsi Banten. Melalui aplikasi ini maka calon pembeli dapat memilih produk yang diinginkan dengan cara melakukan komunikasi langsung dengan si pemilik produk via whatsapp yang sudah disertakan fasilitas di dalam applikasi.
 
 **VISI PADA "GO UM"**
 membantu diskop kab.tangerang untuk dapat memonitor pertumbuhan usaha mikro yang ada di wilayah kab.tangerang
