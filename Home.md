@@ -1,7 +1,5 @@
 **Implementasi ITIL PADA APLIKASI GO UM**
-
-![Screenshot_20190727-171200](Screenshot_20190727-171200)
-***
+[TIDA](Screenshot_20190727-171200.PNG)
 
 
 **VISI PADA "GO UM"**
